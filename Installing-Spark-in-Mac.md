@@ -88,3 +88,8 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
+- validate pyspark
+
+type `pyspark` in the terminal and you should see a jupyter notebook getting launched 
+
+![pyspark successful !!!! ](https://user-images.githubusercontent.com/20022871/81377032-ff4a8200-9147-11ea-97cc-67a539b18a89.png)
