@@ -69,3 +69,16 @@ validate spark installation by typing below
 `spark-shell`
 
 ![apache spark shell](https://user-images.githubusercontent.com/20022871/81373774-db377280-9140-11ea-87ea-67d52440b3cb.png)
+
+- Update profile file  . Update the paths on the  bash file. The bash file could be bashrc or bash_profile etc
+
+
+```
+export SPARK_HOME=/usr/local/Cellar/apache-spark/2.4.5/libexec
+export PATH=$SPARK_HOME/bin:$PATH
+
+export PYSPARK_PYTHON=/usr/local/bin/python3
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+```
+
