@@ -58,17 +58,23 @@ Scala version in my mac is scala 2.12.6
 
 5. Installing Spark
 
-Using brew install 
+- Using brew install 
 
 `brew install apache-spark`
 
 ![Installation status](https://user-images.githubusercontent.com/20022871/81373711-b93df000-9140-11ea-94b2-457e50884e2a.png)
 
-validate spark installation by typing below 
+- Validate spark installation by typing below 
 
 `spark-shell`
 
 ![apache spark shell](https://user-images.githubusercontent.com/20022871/81373774-db377280-9140-11ea-87ea-67d52440b3cb.png)
+
+- Install pyspark
+
+Install pyspark (by default pyspark comes bundled with new Spark versions) for some reason I had issues and had to install pyspark separately
+
+`pip3 install pyspark`
 
 - Update profile file  . Update the paths on the  bash file. The bash file could be bashrc or bash_profile etc
 
