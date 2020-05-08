@@ -55,3 +55,11 @@ Scala language is a general purpose language able to support functional programm
 
 Scala version in my mac is scala 2.12.6
 
+
+5. Installing Spark
+
+- Downloading spark binaries 
+
+
+
+
