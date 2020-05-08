@@ -60,7 +60,6 @@ Scala version in my mac is scala 2.12.6
 
 - Downloading spark binaries 
 
-![images](https://github.com/buzyjess/spark_and_databricks/issues/1#issue-614498360)
-
+![downloadurl](https://github.com/buzyjess/spark_and_databricks/issues/1#issue-614498360)
 
 
