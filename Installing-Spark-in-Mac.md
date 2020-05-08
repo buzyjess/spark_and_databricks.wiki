@@ -61,3 +61,8 @@ Scala version in my mac is scala 2.12.6
 Using brew install 
 
 `brew install apache-spark`
+
+validate spark installation by typing below 
+
+`spark-shell`
+
