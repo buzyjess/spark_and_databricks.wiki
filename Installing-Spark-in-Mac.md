@@ -62,6 +62,7 @@ Using brew install
 
 `brew install apache-spark`
 
+![Installation status](https://user-images.githubusercontent.com/20022871/81373711-b93df000-9140-11ea-94b2-457e50884e2a.png)
 
 validate spark installation by typing below 
 
