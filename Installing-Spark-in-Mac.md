@@ -37,6 +37,7 @@ Once installation is completed, run the below command to update brew.
 if java is not installed,
 
 `brew tap caskroom/versions`
+
 `brew cask install java8`
 
 I am going for java 8 and not going for the java install to avoid the latest version which may not be yet fully tested and compatible for spark/scala
