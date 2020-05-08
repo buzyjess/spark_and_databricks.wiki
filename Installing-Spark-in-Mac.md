@@ -62,7 +62,9 @@ Using brew install
 
 `brew install apache-spark`
 
+
 validate spark installation by typing below 
 
 `spark-shell`
 
+![apache spark shell](https://user-images.githubusercontent.com/20022871/81373774-db377280-9140-11ea-87ea-67d52440b3cb.png)
