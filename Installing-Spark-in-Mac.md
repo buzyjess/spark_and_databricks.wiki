@@ -58,8 +58,6 @@ Scala version in my mac is scala 2.12.6
 
 5. Installing Spark
 
-- Downloading spark binaries 
+Using brew install 
 
-![downloadurl](https://user-images.githubusercontent.com/20022871/81370906-aaa00a80-9139-11ea-8a9c-4bc9d4bfa8e8.png)
-
-
+`brew install apache-spark`
