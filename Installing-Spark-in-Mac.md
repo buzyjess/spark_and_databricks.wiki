@@ -44,10 +44,13 @@ I am going for java 8 and not going for the java install to avoid the latest ver
 Java version in my mac is java 1.8.0_161-b12
 
 4. Scala Installation 
+
 What is Scala ? 
+
 Scala stands for scalable-language and scala means stairs in Italian. 
 Scala language is a general purpose language able to support functional programming and strong static type.   Built on Java and is object oriented like Java and compiles as java byte code,run in jvms, use both java and scala libraries.
  
 `brew install scala` 
+
 Scala version in my mac is scala 2.12.6
 
