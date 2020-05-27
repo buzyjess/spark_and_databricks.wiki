@@ -36,7 +36,7 @@ Once installation is completed, run the below command to update brew.
 
 if java is not installed,
 
-`brew tap caskroom/versions`
+`brew tap homebrew/cask-versions`
 
 `brew cask install java8`
 
